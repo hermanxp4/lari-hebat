@@ -1,0 +1,6 @@
+{
+  "name": "lari-hebat",
+  "version": "1.4.0",
+  "type": "module",
+  "scripts": { "start": "node server.js" }
+}
